@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/fallreach-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for fallreach · Sovereign AI SDR. Your hardware. Your keys. Your pipeline.",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallreach-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
